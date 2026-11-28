@@ -1,61 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Panoramic Stone and Paint logo">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1f1f1f"/>
-      <stop offset="1" stop-color="#0a0a0a"/>
-    </linearGradient>
-    <linearGradient id="stoneLight" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#c4c4c4"/>
-      <stop offset="0.55" stop-color="#8c8c8c"/>
-      <stop offset="1" stop-color="#5e5e5e"/>
-    </linearGradient>
-    <linearGradient id="stoneMid" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#9a9a9a"/>
-      <stop offset="0.55" stop-color="#646464"/>
-      <stop offset="1" stop-color="#3f3f3f"/>
-    </linearGradient>
-    <linearGradient id="stoneDark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#5a5a5a"/>
-      <stop offset="1" stop-color="#262626"/>
-    </linearGradient>
-    <linearGradient id="redStone" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ec2a30"/>
-      <stop offset="0.55" stop-color="#d7191f"/>
-      <stop offset="1" stop-color="#9a1216"/>
-    </linearGradient>
-    <linearGradient id="paint" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#9a1216"/>
-      <stop offset="0.5" stop-color="#d7191f"/>
-      <stop offset="1" stop-color="#ec2a30"/>
-    </linearGradient>
-    <filter id="bevel" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="0.6"/>
-      <feOffset dx="0" dy="0.4" result="o"/>
-      <feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <rect width="64" height="64" rx="11" fill="url(#bg)"/>
-  <rect x="0.5" y="0.5" width="63" height="63" rx="10.5" fill="none" stroke="#3a3a3a" stroke-width="1"/>
-  <!-- stone arch voussoirs -->
-  <g filter="url(#bevel)" stroke="#0a0a0a" stroke-width="0.6" stroke-linejoin="round">
-    <polygon points="12,33 13.98,24.32 21.19,27.79 20,33" fill="url(#stoneMid)"/>
-    <polygon points="13.98,24.32 19.53,17.36 24.52,23.62 21.19,27.79" fill="url(#stoneLight)"/>
-    <polygon points="19.53,17.36 27.55,13.5 29.33,21.3 24.52,23.62" fill="url(#stoneMid)"/>
-    <polygon points="27.55,13.5 36.45,13.5 34.67,21.3 29.33,21.3" fill="url(#redStone)"/>
-    <polygon points="36.45,13.5 44.47,17.36 39.48,23.62 34.67,21.3" fill="url(#stoneMid)"/>
-    <polygon points="44.47,17.36 50.02,24.32 42.81,27.79 39.48,23.62" fill="url(#stoneLight)"/>
-    <polygon points="50.02,24.32 52,33 44,33 42.81,27.79" fill="url(#stoneMid)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="Panaramic stonework mark">
+  <rect width="40" height="40" rx="6" fill="#111111"/>
+  <g stroke="#111111" stroke-width="0.8" stroke-linejoin="round">
+    <polygon points="6,18 8.53,9.97 13.45,13.41 12,18" fill="#8C8C8C"/>
+    <polygon points="8.53,9.97 14.08,5.31 16.62,10.75 13.45,13.41" fill="#555555"/>
+    <polygon points="14.08,5.31 17.57,4.21 18.61,10.12 16.62,10.75" fill="#6B6B6B"/>
+    <polygon points="17.57,4.21 22.43,4.21 21.39,10.12 18.61,10.12" fill="#D7191F"/>
+    <polygon points="22.43,4.21 25.92,5.31 23.38,10.75 21.39,10.12" fill="#7A7A7A"/>
+    <polygon points="25.92,5.31 31.47,9.97 26.55,13.41 23.38,10.75" fill="#555555"/>
+    <polygon points="31.47,9.97 34,18 28,18 26.55,13.41" fill="#8C8C8C"/>
+    <rect x="6" y="18" width="6" height="8" fill="#6B6B6B"/>
+    <rect x="6" y="26" width="6" height="10" fill="#3A3A3A"/>
+    <rect x="28" y="18" width="6" height="8" fill="#6B6B6B"/>
+    <rect x="28" y="26" width="6" height="10" fill="#3A3A3A"/>
   </g>
-  <!-- pillars -->
-  <g stroke="#0a0a0a" stroke-width="0.6" stroke-linejoin="round">
-    <rect x="12" y="33" width="8" height="9" fill="url(#stoneMid)"/>
-    <rect x="12" y="42" width="8" height="9" fill="url(#stoneDark)"/>
-    <rect x="44" y="33" width="8" height="9" fill="url(#stoneMid)"/>
-    <rect x="44" y="42" width="8" height="9" fill="url(#stoneDark)"/>
-  </g>
-  <!-- mortar joint line -->
-  <rect x="11" y="32.4" width="42" height="1.2" fill="#0a0a0a" opacity="0.55"/>
-  <!-- paint brush swoosh -->
-  <path d="M9 55 Q24 50 32 53 T55 55 L55 58 Q32 62 9 58 Z" fill="url(#paint)" opacity="0.95"/>
-  <path d="M9 55 Q24 50 32 53 T55 55" fill="none" stroke="#ec2a30" stroke-width="0.8" opacity="0.8"/>
+  <rect x="4" y="36" width="32" height="2" fill="#BDBDBD"/>
 </svg>
